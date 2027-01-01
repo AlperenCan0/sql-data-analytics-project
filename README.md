@@ -4,8 +4,6 @@ Exploratory and advanced analysis of a sales data warehouse in T-SQL, ending in 
 
 It builds on the Gold layer of my [SQL Data Warehouse](https://github.com/AlperenCan0/sql-data-warehouse-project) project: a star schema with `fact_sales`, `dim_customers` and `dim_products`.
 
-![Project roadmap](02_docs/Project%20Roadmap.png)
-
 ## Key Findings
 
 The data covers 27,659 orders from 18,484 customers between December 2010 and January 2014, worth 29.4M in sales.
